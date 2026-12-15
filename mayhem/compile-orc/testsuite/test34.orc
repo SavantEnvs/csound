@@ -1,0 +1,19 @@
+
+
+sr = 44100
+ksmps = 128
+nchnls = 1
+0dbfs = 1
+
+instr 1
+i0 divz 1,2,3
+ii = (p3<10 ? 1 : 2)
+print ii
+endin
+
+instr 2
+i0 divz 1,2,3
+ii = (p3<10?i0:2)
+print ii
+endin
+

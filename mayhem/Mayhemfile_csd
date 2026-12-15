@@ -1,0 +1,9 @@
+project: savantenvs/csound
+target: csd
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/csd/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_csd
+    libfuzzer: true
+    timeout: 30
