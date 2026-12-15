@@ -1,0 +1,9 @@
+project: savantenvs/csound
+target: compile-orc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/compile-orc/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_compile_orc
+    libfuzzer: true
+    timeout: 30

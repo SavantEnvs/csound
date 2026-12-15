@@ -1,0 +1,9 @@
+project: savantenvs/csound
+target: mp3
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mp3/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_mp3
+    libfuzzer: true
+    timeout: 30
